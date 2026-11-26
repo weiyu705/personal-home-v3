@@ -1094,7 +1094,80 @@ svg.leaflet-image-layer.leaflet-interactive path {
   .text-reveal-enabled .text-reveal-pending,
   .text-reveal-enabled .text-reveal-enter { opacity: 1; transform: none; filter: none; animation: none; }
 }
-</style></head><body><a class="skip" href="#main">跳到主要内容</a><header class="header"><nav class="nav wrap" aria-label="主导航"><a class="name" href="#home" aria-label="李奥冉，返回首页">李奥冉</a><div class="links"><a href="#home">首页</a><a href="#education">上学记</a><a href="#hobbies">我的爱好</a><a href="#footprints">足迹</a><a href="#contact">联系</a></div></nav></header><main id="main" tabindex="-1"><section id="home" class="hero" aria-labelledby="hero-heading">
+
+.links .twin-open:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0;
+  color: #164d70;
+  background: none;
+  border: 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.twin-open:hover { text-decoration: underline; text-underline-offset: 6px; }
+#personal-twin {
+  width: min(524px, calc(100% - 28px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  margin: auto;
+  border: 1px solid #b0c7d4;
+  border-radius: 14px;
+  color: #12364b;
+  background: #f8fbfc;
+  box-shadow: 0 20px 80px rgb(12 44 65 / 28%);
+}
+#personal-twin::backdrop { background: rgb(12 44 65 / 58%); }
+.twin-panel { display: flex; flex-direction: column; height: min(570px, calc(100dvh - 26px)); }
+.twin-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px 22px 18px;
+  border-bottom: 1px solid #d3e2eb;
+  background: linear-gradient(115deg, #e7f1f7, #f4f0e6);
+}
+.twin-header h2 { font-size: clamp(20px, 5vw, 26px); font-weight: 650; line-height: 1.3; }
+.twin-header p { margin-top: 6px; color: #405e70; font-size: 14px; }
+.twin-panel :is(button, input) { font: inherit; }
+.twin-panel button { cursor: pointer; }
+.twin-panel button:disabled { opacity: .65; cursor: wait; }
+.twin-panel :is(button, input, a, .twin-log):focus-visible { outline: 2px solid #076b96; outline-offset: 2px; }
+.twin-panel .twin-close { width: 44px; height: 44px; color: #12364b; background: transparent; border: 0; font-size: 25px; }
+.twin-log { flex: 1; min-height: 0; overflow: auto; overscroll-behavior: contain; padding: 19px 22px; }
+.twin-message {
+  width: fit-content;
+  max-width: 92%;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border-radius: 3px 12px 12px;
+  background: #e9f0f4;
+  font-size: 15px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.twin-message:last-child { margin-bottom: 0; }
+.twin-message.is-question { margin-left: auto; border-radius: 12px 3px 12px 12px; background: #164d70; color: white; }
+.twin-message a { display: block; margin-top: 6px; color: #164d70; text-decoration: underline; text-underline-offset: 3px; font-size: 13px; }
+.twin-controls { padding: 12px 22px 14px; border-top: 1px solid #d3e2eb; }
+.twin-prompts { display: flex; flex-wrap: wrap; gap: 6px; }
+.twin-prompts button { min-height: 40px; padding: 5px 10px; border: 1px solid #acc6d6; border-radius: 6px; color: #164d70; background: #f1f7fa; font-size: 13px; }
+.twin-prompts button:hover, .twin-close:hover { background: #e1ecf2; }
+.twin-compose:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; margin-top: 10px; }
+.twin-compose input { min-width: 0; min-height: 44px; padding: 7px 10px; border: 1px solid #9db8c8; border-radius: 6px; background: white; color: #12364b; font-size: 16px; }
+.twin-compose button { padding: 0 16px; border: 1px solid #164d70; border-radius: 6px; color: white; background: #164d70; }
+.twin-status { margin: 8px 0 0; color: #405e70; font-size: 12px; line-height: 1.5; }
+@media (max-width: 767px) {
+  .links .twin-open { font-size: 13px; }
+  .twin-header, .twin-log, .twin-controls { padding-inline: 14px; }
+  .twin-prompts button { min-height: 44px; }
+}
+</style></head><body><a class="skip" href="#main">跳到主要内容</a><header class="header"><nav class="nav wrap" aria-label="主导航"><a class="name" href="#home" aria-label="李奥冉，返回首页">李奥冉</a><div class="links"><a href="#home">首页</a><a href="#education">上学记</a><a href="#hobbies">我的爱好</a><a href="#footprints">足迹</a><a href="#contact">联系</a><button type="button" class="twin-open" aria-haspopup="dialog" aria-controls="personal-twin" hidden>AI 分身</button></div></nav></header><main id="main" tabindex="-1"><section id="home" class="hero" aria-labelledby="hero-heading">
       <video class="hero-video" autoplay muted loop playsinline aria-hidden="true" tabindex="-1"><source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260808_075824_7c8a2ef3-826c-43ca-81a1-162429faa306.mp4" type="video/mp4"></video>
       <div class="hero-content wrap">
       <h1 id="hero-heading">李奥冉</h1>
@@ -1146,7 +1219,33 @@ svg.leaflet-image-layer.leaflet-interactive path {
         </div>
       </div>
     </section>
-  </main><footer class="footer-surface"><div class="footer wrap"><p>© 2026 李奥冉</p><a href="#home" class="text-link">回到首页 ↑</a></div></footer><script>
+  </main><footer class="footer-surface"><div class="footer wrap"><p>© 2026 李奥冉</p><a href="#home" class="text-link">回到首页 ↑</a></div></footer><dialog id="personal-twin" data-engine="twin-runtime/engine.mjs" aria-labelledby="twin-title" aria-describedby="twin-description">
+  <div class="twin-panel">
+    <header class="twin-header">
+      <div>
+        <h2 id="twin-title">李奥冉的 AI 分身</h2>
+        <p id="twin-description">关于我的问题，可以从主页里的故事问起。</p>
+      </div>
+      <form method="dialog"><button class="twin-close" aria-label="关闭对话" autofocus>×</button></form>
+    </header>
+    <div class="twin-log" role="log" aria-label="对话记录" aria-live="polite" tabindex="0">
+      <p class="twin-message">你好，我是李奥冉的 AI 分身。你可以问我的求学经历、爱好，或我去过的城市。</p>
+    </div>
+    <div class="twin-controls">
+      <div class="twin-prompts" aria-label="试问">
+        <button type="button" data-topic="education">在哪里上学？</button>
+        <button type="button" data-topic="hobbies">平时喜欢做什么？</button>
+        <button type="button" data-topic="city-3">威海有哪些照片？</button>
+      </div>
+      <form class="twin-compose" hidden>
+        <input name="question" aria-label="向 AI 分身提问" placeholder="问问我的主页…" maxlength="200" required autocomplete="off">
+        <button type="submit">发送</button>
+      </form>
+      <p class="twin-status" role="status">首次自由提问时加载模型，问题在当前浏览器处理。</p>
+    </div>
+  </div>
+</dialog>
+<script>
     (() => {
       const video = document.querySelector('.hero-video');
       const control = document.querySelector('.video-control');
@@ -1638,7 +1737,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     if (motion.matches || !('IntersectionObserver' in window)) return;
     const selector = 'h1,h2,h3,p,figcaption,summary,nav a,.actions a,.phone,.email,.text-link,.music-original,label,select,textarea,button,output';
     const texts = [...document.querySelectorAll(selector)].filter(element =>
-      !element.closest('#travel-map,#city-list,.skip,noscript,.music-turn') &&
+      !element.closest('#travel-map,#city-list,#personal-twin,.twin-open,.skip,noscript,.music-turn') &&
       !element.parentElement.closest(selector) &&
       (element.textContent.trim() || element.matches('textarea'))
     );
@@ -1671,5 +1770,125 @@ svg.leaflet-image-layer.leaflet-interactive path {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
   else init();
+})();
+</script><script id="twin-data" type="application/json">[{"id": "intro", "section": "home", "answer": "我是李奥冉。我在深圳未来技术学院读计算机科学与技术，平时喜欢旅游、打羽毛球和听歌。主页有我的校园照片和旅行足迹。"}, {"id": "education", "section": "education", "answer": "我先后在桃南小学、太原市志达中学和山西大学附属中学上学，现在在天津大学香港理工大学深圳未来技术学院读计算机科学与技术。"}, {"id": "campus", "section": "education", "answer": "上学记里共有 12 张校园照片，分别来自初中、高中和大学阶段。可以点击学校切换相册。"}, {"id": "hobbies", "section": "hobbies", "answer": "我平时喜欢旅游、打羽毛球和听歌。旅行照片在足迹里，羽毛球和音乐的内容可以在爱好栏目展开看。"}, {"id": "music", "section": "hobbies", "answer": "我最喜欢的歌手是邓紫棋。听歌这一栏有演出、应援棒和听歌报告的照片，可以翻页查看。"}, {"id": "badminton", "section": "hobbies", "answer": "我喜欢打羽毛球。爱好栏目配了一张尤尼克斯疾光 1000Z 的插画。"}, {"id": "travel", "section": "footprints", "answer": "我把去过的 18 座城市放在足迹地图里：太原、天津、北京、威海、西安、成都、重庆、乌鲁木齐、贵阳、桂林、广州、香港、深圳、福州、厦门、杭州、南京、上海。"}, {"id": "contact", "section": "contact", "answer": "可以在联系栏目找到我公开的联系方式，也可以通过那里的表单留下建议。"}, {"id": "city-0", "city": "太原", "section": "footprints", "answer": "太原在我的旅行足迹里。照片墙用双塔寺作为城市封面。 晋祠有古建筑与园林，双塔是城里的老地标；想看山西各地的文物，可以去山西博物院。"}, {"id": "city-1", "city": "天津", "section": "footprints", "answer": "天津在我的旅行足迹里。照片墙用天津之眼作为城市封面。 海河穿城而过，五大道的老洋楼各有模样，沿河散步和拐进街巷是两种看天津的方式。"}, {"id": "city-2", "city": "北京", "section": "footprints", "answer": "北京在我的旅行足迹里。照片墙用天坛祈年殿作为城市封面。 钟鼓楼、景山和故宫沿中轴线展开。沿着这条线走，能看见老北京的城市格局。"}, {"id": "city-3", "city": "威海", "section": "footprints", "answer": "威海在我的旅行足迹里。我在主页放了 3 张旅行照片，内容有伸向海面的栈道、浪花、礁石和海鸥、海边与远处的轮船。 海水浴场、海边栈道和刘公岛，都是威海看海的去处。沿岸走走，可以看浪花和海鸥，也可以坐船去岛上。"}, {"id": "city-4", "city": "西安", "section": "footprints", "answer": "西安在我的旅行足迹里。照片墙用钟楼作为城市封面。 明代城墙围出老城的轮廓，护城河与城门仍在，登上城墙，能换个高度看城里的街区。"}, {"id": "city-5", "city": "成都", "section": "footprints", "answer": "成都在我的旅行足迹里。照片墙用安顺廊桥作为城市封面。 人民公园里有老茶馆鹤鸣茶社。盖碗茶摆上桌，坐着聊天，就是成都很常见的午后。"}, {"id": "city-6", "city": "重庆", "section": "footprints", "answer": "重庆在我的旅行足迹里。照片墙用洪崖洞作为城市封面。 山城步道贴着坡坎和江岸延伸，李子坝的单轨穿楼而过，高低错落是重庆最直观的特点。"}, {"id": "city-7", "city": "乌鲁木齐", "section": "footprints", "answer": "乌鲁木齐在我的旅行足迹里。照片墙用国际大巴扎作为城市封面。 国际大巴扎能找到馕和各色小吃；想继续逛吃，还可以去领馆巷喝茶、到七坊街吃烤包子。"}, {"id": "city-8", "city": "贵阳", "section": "footprints", "answer": "贵阳在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有贵州旅行时的山间村落。 甲秀楼是贵阳的老地标，黔灵山可以登山、看树和望城，城里就留着一块山林。"}, {"id": "city-9", "city": "桂林", "section": "footprints", "answer": "桂林在我的旅行足迹里。照片墙用象鼻山作为城市封面。 漓江两岸的喀斯特山峰形态各异，晴天看山的轮廓，烟雨里看山水慢慢隐入远处。"}, {"id": "city-10", "city": "广州", "section": "footprints", "answer": "广州在我的旅行足迹里。我在主页放了 2 张旅行照片，内容有夜色里的广州塔、观景层的高度标牌。 西关的骑楼替行人挡雨遮阳，茶楼里摆着一盅茶几碟点心，老街与早茶都是广州的日常。"}, {"id": "city-11", "city": "香港", "section": "footprints", "answer": "香港在我的旅行足迹里。照片墙用维多利亚港作为城市封面。 天星小轮往返香港岛与九龙。坐船过海时，可以从水面上看维港两岸的高楼。"}, {"id": "city-12", "city": "深圳", "section": "footprints", "answer": "深圳在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有来了就是深圳人。 深圳湾的滨海长廊连着红树林与城市公园，高楼旁留着看海、骑车和散步的空间。"}, {"id": "city-13", "city": "福州", "section": "footprints", "answer": "福州在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有街巷里的大树与灯笼。 三坊七巷里有成片古厝，老榕树的枝叶伸进街巷。福州的“榕城”别称，也和这些树有关。"}, {"id": "city-14", "city": "厦门", "section": "footprints", "answer": "厦门在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有海边步道与对岸的楼群。 鼓浪屿有风琴与唱片展馆，看海之外，也能沿着音乐主题的路线慢慢逛这座小岛。"}, {"id": "city-15", "city": "杭州", "section": "footprints", "answer": "杭州在我的旅行足迹里。我在主页放了 2 张旅行照片，内容有旅行时点的一道菜、湖边歇脚时的片刻。 西湖边有临湖的茶舍，山间有龙井茶园，看湖与喝茶常常可以安排在同一个下午。"}, {"id": "city-16", "city": "南京", "section": "footprints", "answer": "南京在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有旅行中的一餐。 明城墙从玄武湖边经过。登城可以望见湖面、紫金山和鸡鸣寺，城与山水靠得很近。"}, {"id": "city-17", "city": "上海", "section": "footprints", "answer": "上海在我的旅行足迹里。照片墙用东方明珠作为城市封面。 外滩沿黄浦江排开一座座老建筑，立面风格并不相同，沿江走一段就能细看这些差别。"}]</script><script>(() => {
+  const dialog = document.getElementById('personal-twin');
+  const opener = document.querySelector('.twin-open');
+  const log = dialog.querySelector('.twin-log');
+  const form = dialog.querySelector('.twin-compose');
+  const status = dialog.querySelector('.twin-status');
+  const question = form.elements.question;
+  const send = form.querySelector('button');
+  const prompts = [...dialog.querySelectorAll('[data-topic]')];
+  const data = JSON.parse(document.getElementById('twin-data').textContent);
+  const facts = new Map(data.map(fact => [fact.id, fact]));
+  const cities = data.filter(fact => fact.city);
+  const sourceNames = {home: '查看首页', education: '查看上学记', hobbies: '查看我的爱好', footprints: '查看足迹', contact: '查看联系栏目'};
+  let lastTopics = [];
+  let engine;
+  let engineReady = false;
+
+  opener.hidden = false;
+  opener.addEventListener('click', () => dialog.showModal());
+  dialog.addEventListener('close', () => opener.focus({preventScroll: true}));
+  if (typeof Worker === 'function' && typeof WebAssembly === 'object' &&
+      typeof DecompressionStream === 'function' && /^https?:$/.test(location.protocol)) {
+    form.hidden = false;
+  } else {
+    status.textContent = '可点击上方的问题查看主页资料。';
+  }
+
+  function addMessage(text, asking = false) {
+    const node = document.createElement('p');
+    node.className = asking ? 'twin-message is-question' : 'twin-message';
+    node.textContent = text;
+    log.append(node);
+    log.scrollTop = log.scrollHeight;
+    return node;
+  }
+
+  function answer(topics) {
+    const matches = [...new Set(topics)].map(id => facts.get(id)).filter(Boolean);
+    lastTopics = matches.map(fact => fact.id);
+    if (!matches.length) {
+      addMessage('主页没有足够的资料回答这个问题。你也可以问问学校、爱好或旅行足迹。');
+      return;
+    }
+    for (const fact of matches) {
+      const message = addMessage(fact.answer);
+      const link = document.createElement('a');
+      link.href = '#' + fact.section;
+      link.textContent = sourceNames[fact.section];
+      link.addEventListener('click', () => dialog.close());
+      message.append(link);
+    }
+    log.scrollTop = log.scrollHeight;
+  }
+
+  for (const prompt of prompts) {
+    prompt.addEventListener('click', () => {
+      addMessage(prompt.textContent, true);
+      answer([prompt.dataset.topic]);
+    });
+  }
+
+  function match(text) {
+    if (/年龄|几岁|生日|出生|家庭|住址|住哪|身高|收入|密码|身份证|感情|女朋友|男朋友|天气|哪一年|什么时候|几月份/.test(text)) return [];
+    const mentioned = cities.filter(fact => text.includes(fact.city));
+    if (mentioned.length && /去过|玩过|到过|旅行|旅游|照片|相片|足迹|景点|说说|介绍/.test(text)) {
+      return mentioned.slice(0, 2).map(fact => fact.id);
+    }
+    if (/(去过|到过|玩过)[\u4e00-\u9fff]{2,8}(吗|没有|没)[？?。]*$/.test(text)) return [];
+    if (/^(那|那边|那里)?(还)?(有|有没有|能看)(旅行)?(照片|相片)(吗|么)?[？?。\s]*$/.test(text)) {
+      const last = facts.get(lastTopics[0]);
+      if (last && (last.city || ['music', 'campus'].includes(last.id))) return [last.id];
+    }
+    status.textContent = engineReady ? '正在查找相关资料…' : '正在加载问答模型，首次使用需要一点时间…';
+    engine ||= new Worker(new URL(dialog.dataset.engine, document.baseURI), {type: 'module'});
+    return new Promise((resolve, reject) => {
+      const timer = setTimeout(() => reject(new Error('Model timed out')), 180000);
+      engine.onmessage = ({data}) => {
+        clearTimeout(timer);
+        if (!Array.isArray(data.topics)) {
+          reject(new Error(data.error || 'Model response invalid'));
+          return;
+        }
+        engineReady = true;
+        resolve(data.topics);
+      };
+      engine.onerror = () => {
+        clearTimeout(timer);
+        reject(new Error('Model failed to start'));
+      };
+      engine.postMessage(text);
+    });
+  }
+
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const text = question.value.trim();
+    if (!text || send.disabled) return;
+    const pending = addMessage(text, true);
+    question.value = '';
+    question.readOnly = true;
+    send.disabled = true;
+    prompts.forEach(prompt => { prompt.disabled = true; });
+    status.textContent = '正在查找相关的主页资料…';
+    try {
+      answer(await match(text));
+      status.textContent = '问题在当前浏览器处理。';
+    } catch {
+      engine?.terminate();
+      engine = null;
+      engineReady = false;
+      pending.remove();
+      question.value = text;
+      status.textContent = '问答模型暂时无法加载。可重试，或点上方的问题查看资料。';
+    } finally {
+      question.readOnly = false;
+      send.disabled = false;
+      prompts.forEach(prompt => { prompt.disabled = false; });
+    }
+  });
 })();
 </script></body></html>
