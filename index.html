@@ -1219,12 +1219,12 @@ svg.leaflet-image-layer.leaflet-interactive path {
         </div>
       </div>
     </section>
-  </main><footer class="footer-surface"><div class="footer wrap"><p>© 2026 李奥冉</p><a href="#home" class="text-link">回到首页 ↑</a></div></footer><dialog id="personal-twin" data-engine="twin-runtime/engine.mjs" aria-labelledby="twin-title" aria-describedby="twin-description">
+  </main><footer class="footer-surface"><div class="footer wrap"><p>© 2026 李奥冉</p><a href="#home" class="text-link">回到首页 ↑</a></div></footer><dialog id="personal-twin" data-agent-id="agent_6301m8rtd3tkecq8awkssqsfekzt" aria-labelledby="twin-title" aria-describedby="twin-description">
   <div class="twin-panel">
     <header class="twin-header">
       <div>
         <h2 id="twin-title">李奥冉的 AI 分身</h2>
-        <p id="twin-description">关于我的问题，可以从主页里的故事问起。</p>
+        <p id="twin-description">根据主页资料回答求学、爱好和足迹相关问题。</p>
       </div>
       <form method="dialog"><button class="twin-close" aria-label="关闭对话" autofocus>×</button></form>
     </header>
@@ -1233,15 +1233,15 @@ svg.leaflet-image-layer.leaflet-interactive path {
     </div>
     <div class="twin-controls">
       <div class="twin-prompts" aria-label="试问">
-        <button type="button" data-topic="education">在哪里上学？</button>
-        <button type="button" data-topic="hobbies">平时喜欢做什么？</button>
-        <button type="button" data-topic="city-3">威海有哪些照片？</button>
+        <button type="button">在哪里上学？</button>
+        <button type="button">平时喜欢做什么？</button>
+        <button type="button">威海有哪些照片？</button>
       </div>
       <form class="twin-compose" hidden>
         <input name="question" aria-label="向 AI 分身提问" placeholder="问问我的主页…" maxlength="200" required autocomplete="off">
         <button type="submit">发送</button>
       </form>
-      <p class="twin-status" role="status">首次自由提问时加载模型，问题在当前浏览器处理。</p>
+      <p class="twin-status" role="status">问题会发送给 ElevenLabs。请勿输入敏感个人信息。</p>
     </div>
   </div>
 </dialog>
@@ -1771,7 +1771,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
   else init();
 })();
-</script><script id="twin-data" type="application/json">[{"id": "intro", "section": "home", "answer": "我是李奥冉。我在深圳未来技术学院读计算机科学与技术，平时喜欢旅游、打羽毛球和听歌。主页有我的校园照片和旅行足迹。"}, {"id": "education", "section": "education", "answer": "我先后在桃南小学、太原市志达中学和山西大学附属中学上学，现在在天津大学香港理工大学深圳未来技术学院读计算机科学与技术。"}, {"id": "campus", "section": "education", "answer": "上学记里共有 12 张校园照片，分别来自初中、高中和大学阶段。可以点击学校切换相册。"}, {"id": "hobbies", "section": "hobbies", "answer": "我平时喜欢旅游、打羽毛球和听歌。旅行照片在足迹里，羽毛球和音乐的内容可以在爱好栏目展开看。"}, {"id": "music", "section": "hobbies", "answer": "我最喜欢的歌手是邓紫棋。听歌这一栏有演出、应援棒和听歌报告的照片，可以翻页查看。"}, {"id": "badminton", "section": "hobbies", "answer": "我喜欢打羽毛球。爱好栏目配了一张尤尼克斯疾光 1000Z 的插画。"}, {"id": "travel", "section": "footprints", "answer": "我把去过的 18 座城市放在足迹地图里：太原、天津、北京、威海、西安、成都、重庆、乌鲁木齐、贵阳、桂林、广州、香港、深圳、福州、厦门、杭州、南京、上海。"}, {"id": "contact", "section": "contact", "answer": "可以在联系栏目找到我公开的联系方式，也可以通过那里的表单留下建议。"}, {"id": "city-0", "city": "太原", "section": "footprints", "answer": "太原在我的旅行足迹里。照片墙用双塔寺作为城市封面。 晋祠有古建筑与园林，双塔是城里的老地标；想看山西各地的文物，可以去山西博物院。"}, {"id": "city-1", "city": "天津", "section": "footprints", "answer": "天津在我的旅行足迹里。照片墙用天津之眼作为城市封面。 海河穿城而过，五大道的老洋楼各有模样，沿河散步和拐进街巷是两种看天津的方式。"}, {"id": "city-2", "city": "北京", "section": "footprints", "answer": "北京在我的旅行足迹里。照片墙用天坛祈年殿作为城市封面。 钟鼓楼、景山和故宫沿中轴线展开。沿着这条线走，能看见老北京的城市格局。"}, {"id": "city-3", "city": "威海", "section": "footprints", "answer": "威海在我的旅行足迹里。我在主页放了 3 张旅行照片，内容有伸向海面的栈道、浪花、礁石和海鸥、海边与远处的轮船。 海水浴场、海边栈道和刘公岛，都是威海看海的去处。沿岸走走，可以看浪花和海鸥，也可以坐船去岛上。"}, {"id": "city-4", "city": "西安", "section": "footprints", "answer": "西安在我的旅行足迹里。照片墙用钟楼作为城市封面。 明代城墙围出老城的轮廓，护城河与城门仍在，登上城墙，能换个高度看城里的街区。"}, {"id": "city-5", "city": "成都", "section": "footprints", "answer": "成都在我的旅行足迹里。照片墙用安顺廊桥作为城市封面。 人民公园里有老茶馆鹤鸣茶社。盖碗茶摆上桌，坐着聊天，就是成都很常见的午后。"}, {"id": "city-6", "city": "重庆", "section": "footprints", "answer": "重庆在我的旅行足迹里。照片墙用洪崖洞作为城市封面。 山城步道贴着坡坎和江岸延伸，李子坝的单轨穿楼而过，高低错落是重庆最直观的特点。"}, {"id": "city-7", "city": "乌鲁木齐", "section": "footprints", "answer": "乌鲁木齐在我的旅行足迹里。照片墙用国际大巴扎作为城市封面。 国际大巴扎能找到馕和各色小吃；想继续逛吃，还可以去领馆巷喝茶、到七坊街吃烤包子。"}, {"id": "city-8", "city": "贵阳", "section": "footprints", "answer": "贵阳在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有贵州旅行时的山间村落。 甲秀楼是贵阳的老地标，黔灵山可以登山、看树和望城，城里就留着一块山林。"}, {"id": "city-9", "city": "桂林", "section": "footprints", "answer": "桂林在我的旅行足迹里。照片墙用象鼻山作为城市封面。 漓江两岸的喀斯特山峰形态各异，晴天看山的轮廓，烟雨里看山水慢慢隐入远处。"}, {"id": "city-10", "city": "广州", "section": "footprints", "answer": "广州在我的旅行足迹里。我在主页放了 2 张旅行照片，内容有夜色里的广州塔、观景层的高度标牌。 西关的骑楼替行人挡雨遮阳，茶楼里摆着一盅茶几碟点心，老街与早茶都是广州的日常。"}, {"id": "city-11", "city": "香港", "section": "footprints", "answer": "香港在我的旅行足迹里。照片墙用维多利亚港作为城市封面。 天星小轮往返香港岛与九龙。坐船过海时，可以从水面上看维港两岸的高楼。"}, {"id": "city-12", "city": "深圳", "section": "footprints", "answer": "深圳在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有来了就是深圳人。 深圳湾的滨海长廊连着红树林与城市公园，高楼旁留着看海、骑车和散步的空间。"}, {"id": "city-13", "city": "福州", "section": "footprints", "answer": "福州在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有街巷里的大树与灯笼。 三坊七巷里有成片古厝，老榕树的枝叶伸进街巷。福州的“榕城”别称，也和这些树有关。"}, {"id": "city-14", "city": "厦门", "section": "footprints", "answer": "厦门在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有海边步道与对岸的楼群。 鼓浪屿有风琴与唱片展馆，看海之外，也能沿着音乐主题的路线慢慢逛这座小岛。"}, {"id": "city-15", "city": "杭州", "section": "footprints", "answer": "杭州在我的旅行足迹里。我在主页放了 2 张旅行照片，内容有旅行时点的一道菜、湖边歇脚时的片刻。 西湖边有临湖的茶舍，山间有龙井茶园，看湖与喝茶常常可以安排在同一个下午。"}, {"id": "city-16", "city": "南京", "section": "footprints", "answer": "南京在我的旅行足迹里。我在主页放了 1 张旅行照片，内容有旅行中的一餐。 明城墙从玄武湖边经过。登城可以望见湖面、紫金山和鸡鸣寺，城与山水靠得很近。"}, {"id": "city-17", "city": "上海", "section": "footprints", "answer": "上海在我的旅行足迹里。照片墙用东方明珠作为城市封面。 外滩沿黄浦江排开一座座老建筑，立面风格并不相同，沿江走一段就能细看这些差别。"}]</script><script>(() => {
+</script><script>(() => {
   const dialog = document.getElementById('personal-twin');
   const opener = document.querySelector('.twin-open');
   const log = dialog.querySelector('.twin-log');
@@ -1779,116 +1779,124 @@ svg.leaflet-image-layer.leaflet-interactive path {
   const status = dialog.querySelector('.twin-status');
   const question = form.elements.question;
   const send = form.querySelector('button');
-  const prompts = [...dialog.querySelectorAll('[data-topic]')];
-  const data = JSON.parse(document.getElementById('twin-data').textContent);
-  const facts = new Map(data.map(fact => [fact.id, fact]));
-  const cities = data.filter(fact => fact.city);
-  const sourceNames = {home: '查看首页', education: '查看上学记', hobbies: '查看我的爱好', footprints: '查看足迹', contact: '查看联系栏目'};
-  let lastTopics = [];
-  let engine;
-  let engineReady = false;
+  const prompts = [...dialog.querySelectorAll('.twin-prompts button')];
+  const notice = status.textContent;
+  const greeting = log.firstElementChild;
+  const links = [['上学记', 'education'], ['我的爱好', 'hobbies'], ['足迹', 'footprints'], ['联系栏目', 'contact']];
+  let connection;
+  let pending;
 
   opener.hidden = false;
-  opener.addEventListener('click', () => dialog.showModal());
-  dialog.addEventListener('close', () => opener.focus({preventScroll: true}));
-  if (typeof Worker === 'function' && typeof WebAssembly === 'object' &&
-      typeof DecompressionStream === 'function' && /^https?:$/.test(location.protocol)) {
-    form.hidden = false;
+  if (typeof WebSocket !== 'function' || !/^https?:$/.test(location.protocol)) {
+    status.textContent = '请从公开主页打开对话。';
+    prompts.forEach(button => { button.disabled = true; });
   } else {
-    status.textContent = '可点击上方的问题查看主页资料。';
+    form.hidden = false;
   }
+  opener.addEventListener('click', () => dialog.showModal());
+  dialog.addEventListener('close', () => {
+    connection?.socket.close();
+    connection = null;
+    pending?.reject(new Error('Dialog closed'));
+    opener.focus({preventScroll: true});
+    log.replaceChildren(greeting);
+    question.value = '';
+    status.textContent = notice;
+  });
 
   function addMessage(text, asking = false) {
-    const node = document.createElement('p');
-    node.className = asking ? 'twin-message is-question' : 'twin-message';
-    node.textContent = text;
-    log.append(node);
+    const message = document.createElement('p');
+    message.className = asking ? 'twin-message is-question' : 'twin-message';
+    message.textContent = text;
+    if (!asking) {
+      for (const [label, anchor] of links) {
+        if (!text.includes(label)) continue;
+        const link = document.createElement('a');
+        link.textContent = '查看' + label;
+        link.href = '#' + anchor;
+        link.addEventListener('click', () => dialog.close());
+        message.append(link);
+      }
+    }
+    log.append(message);
     log.scrollTop = log.scrollHeight;
-    return node;
+    return message;
   }
 
-  function answer(topics) {
-    const matches = [...new Set(topics)].map(id => facts.get(id)).filter(Boolean);
-    lastTopics = matches.map(fact => fact.id);
-    if (!matches.length) {
-      addMessage('主页没有足够的资料回答这个问题。你也可以问问学校、爱好或旅行足迹。');
-      return;
-    }
-    for (const fact of matches) {
-      const message = addMessage(fact.answer);
-      const link = document.createElement('a');
-      link.href = '#' + fact.section;
-      link.textContent = sourceNames[fact.section];
-      link.addEventListener('click', () => dialog.close());
-      message.append(link);
-    }
-    log.scrollTop = log.scrollHeight;
-  }
-
-  for (const prompt of prompts) {
-    prompt.addEventListener('click', () => {
-      addMessage(prompt.textContent, true);
-      answer([prompt.dataset.topic]);
+  function openConnection() {
+    const url = new URL('wss://api.elevenlabs.io/v1/convai/conversation');
+    url.searchParams.set('agent_id', dialog.dataset.agentId);
+    const socket = new WebSocket(url);
+    const session = {socket, ready: false};
+    const sendEvent = event => socket.send(JSON.stringify(event));
+    session.send = text => sendEvent({type: 'user_message', text});
+    socket.addEventListener('open', () => sendEvent({
+      type: 'conversation_initiation_client_data',
+      conversation_config_override: {conversation: {text_only: true}},
+    }));
+    socket.addEventListener('message', ({data}) => {
+      const event = JSON.parse(data);
+      if (event.type === 'ping') {
+        sendEvent({type: 'pong', event_id: event.ping_event.event_id});
+      } else if (event.type === 'conversation_initiation_metadata') {
+        session.ready = true;
+        if (pending?.session === session) session.send(pending.text);
+      } else if (event.type === 'agent_response' && pending?.session === session) {
+        const reply = event.agent_response_event?.agent_response?.trim();
+        if (reply) pending.resolve(reply);
+      }
     });
+    const disconnected = () => {
+      if (connection === session) connection = null;
+      if (pending?.session === session) pending.reject(new Error('Connection closed'));
+    };
+    socket.addEventListener('error', disconnected);
+    socket.addEventListener('close', disconnected);
+    return session;
   }
 
-  function match(text) {
-    if (/年龄|几岁|生日|出生|家庭|住址|住哪|身高|收入|密码|身份证|感情|女朋友|男朋友|天气|哪一年|什么时候|几月份/.test(text)) return [];
-    const mentioned = cities.filter(fact => text.includes(fact.city));
-    if (mentioned.length && /去过|玩过|到过|旅行|旅游|照片|相片|足迹|景点|说说|介绍/.test(text)) {
-      return mentioned.slice(0, 2).map(fact => fact.id);
-    }
-    if (/(去过|到过|玩过)[\u4e00-\u9fff]{2,8}(吗|没有|没)[？?。]*$/.test(text)) return [];
-    if (/^(那|那边|那里)?(还)?(有|有没有|能看)(旅行)?(照片|相片)(吗|么)?[？?。\s]*$/.test(text)) {
-      const last = facts.get(lastTopics[0]);
-      if (last && (last.city || ['music', 'campus'].includes(last.id))) return [last.id];
-    }
-    status.textContent = engineReady ? '正在查找相关资料…' : '正在加载问答模型，首次使用需要一点时间…';
-    engine ||= new Worker(new URL(dialog.dataset.engine, document.baseURI), {type: 'module'});
-    return new Promise((resolve, reject) => {
-      const timer = setTimeout(() => reject(new Error('Model timed out')), 180000);
-      engine.onmessage = ({data}) => {
-        clearTimeout(timer);
-        if (!Array.isArray(data.topics)) {
-          reject(new Error(data.error || 'Model response invalid'));
-          return;
-        }
-        engineReady = true;
-        resolve(data.topics);
-      };
-      engine.onerror = () => {
-        clearTimeout(timer);
-        reject(new Error('Model failed to start'));
-      };
-      engine.postMessage(text);
-    });
-  }
-
-  form.addEventListener('submit', async event => {
-    event.preventDefault();
-    const text = question.value.trim();
-    if (!text || send.disabled) return;
-    const pending = addMessage(text, true);
+  async function ask(text) {
+    if (!text || text.length > 200 || send.disabled) return;
+    const message = addMessage(text, true);
     question.value = '';
     question.readOnly = true;
     send.disabled = true;
-    prompts.forEach(prompt => { prompt.disabled = true; });
-    status.textContent = '正在查找相关的主页资料…';
+    prompts.forEach(button => { button.disabled = true; });
+    status.textContent = '正在生成回答…';
+    let timeout;
     try {
-      answer(await match(text));
-      status.textContent = '问题在当前浏览器处理。';
+      if (!connection || connection.socket.readyState >= WebSocket.CLOSING) connection = openConnection();
+      const session = connection;
+      const reply = await new Promise((resolve, reject) => {
+        pending = {session, text, resolve, reject};
+        timeout = setTimeout(() => reject(new Error('Response timed out')), 35000);
+        if (session.ready) session.send(text);
+      });
+      if (dialog.open) {
+        addMessage(reply);
+        status.textContent = notice;
+      }
     } catch {
-      engine?.terminate();
-      engine = null;
-      engineReady = false;
-      pending.remove();
-      question.value = text;
-      status.textContent = '问答模型暂时无法加载。可重试，或点上方的问题查看资料。';
+      connection?.socket.close();
+      connection = null;
+      if (dialog.open) {
+        message.remove();
+        question.value = text;
+        status.textContent = '暂时无法获取回复。请检查网络，或稍后重试。';
+      }
     } finally {
+      clearTimeout(timeout);
+      pending = null;
       question.readOnly = false;
       send.disabled = false;
-      prompts.forEach(prompt => { prompt.disabled = false; });
+      prompts.forEach(button => { button.disabled = false; });
     }
+  }
+
+  for (const button of prompts) button.addEventListener('click', () => ask(button.textContent.trim()));
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    ask(question.value.trim());
   });
 })();
 </script></body></html>
